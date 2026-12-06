@@ -57,7 +57,7 @@ Full guide: [local/README.md](local/README.md)
 
 ```
 .
-├── README.md                  # You are here
+├── README.md                  
 ├── LICENSE
 ├── .gitignore
 ├── colab/
@@ -67,7 +67,7 @@ Full guide: [local/README.md](local/README.md)
 │   ├── README.md
 │   ├── requirements.txt
 │   └── ascii_dot_art_local.py
-└── assets/                    # (optional) demo images/GIFs for the README
+└── assets/                   
 ```
 
 ## Tech Stack
