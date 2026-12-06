@@ -1,1 +1,6 @@
-
+ascii-image
+pillow>=9.1.0
+rembg
+onnxruntime
+opencv-python-headless
+numpy
