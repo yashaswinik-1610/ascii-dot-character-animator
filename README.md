@@ -28,7 +28,13 @@ Available in two versions, so you can run it however you like:
 | `<name>_ascii_art_N.gif` / `<name>_dot_art_N.gif` | Animated, looping GIF |
 | `<name>_ascii_image_N.png` / `<name>_dot_image_N.png` | Static PNG frame |
 
-> *Add screenshots or example GIFs here, e.g. `![Demo](assets/demo.gif)`*
+### Demo
+
+| Original | ASCII Art | Dot Art |
+|:---:|:---:|:---:|
+| <img src="assets/original.png" width="260"> | <img src="assets/ascii_demo.gif" width="260"> | <img src="assets/dot_demo.gif" width="260"> |
+
+*Artwork credit: see [Credits](#-credits--attribution) below.*
 
 ---
 
@@ -67,7 +73,7 @@ Full guide: [local/README.md](local/README.md)
 │   ├── README.md
 │   ├── requirements.txt
 │   └── ascii_dot_art_local.py
-└── assets/                   
+└── assets/                    
 ```
 
 ## Tech Stack
@@ -101,3 +107,13 @@ You can tweak these values directly in the code:
 ## Contributing
 
 Issues and pull requests are welcome. Ideas: more color presets for the sparkle, a command-line interface, a web UI, adjustable settings via arguments.
+
+## Credits & Attribution
+
+The sample artwork used in the demo images above was sourced from the Pinterest account [**cheesecherie**](https://in.pinterest.com/cheesecherie/). All rights to the original artwork belong to its respective artist(s). It is shown here only to demonstrate what the tool does, and it is **not** covered by this project's MIT license.
+
+If you are the artist or rights holder and would like the image credited differently or removed, please open an issue and it will be taken down promptly.
+
+## License
+
+The **code** in this repository is released under the [MIT License](LICENSE). Demo artwork in `assets/` is excluded from that license (see Credits above).
