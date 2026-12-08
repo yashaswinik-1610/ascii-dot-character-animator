@@ -45,7 +45,7 @@ Available in two versions, so you can run it however you like:
 2. Paste the contents of [`colab/ascii_dot_art_colab.py`](colab/ascii_dot_art_colab.py) into a cell and run it.
 3. Upload your image, choose a style, download your art.
 
-Full guide: [colab/README.md](colab/README.md)
+Full guide: [Colab/README.md](Colab/README.md)
 
 ### Option 2: Local
 ```bash
