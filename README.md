@@ -34,7 +34,7 @@ Available in two versions, so you can run it however you like:
 |:---:|:---:|:---:|
 | <img src="assets/original.png" width="260"> | <img src="assets/ascii_demo.gif" width="260"> | <img src="assets/dot_demo.gif" width="260"> |
 
-*Artwork credit: see [Credits & Attribution](assets/Credits & Attribution.txt) below or from the file.*
+*Artwork credit is included both in the repository and below in the README too.*
 
 ---
 
@@ -63,17 +63,23 @@ Full guide: [local/README.md](local/README.md)
 
 ```
 .
-├── README.md                  
-├── LICENSE
-├── .gitignore
-├── colab/
+├── Colab/
 │   ├── README.md
 │   └── ascii_dot_art_colab.py
+├── assets/
+│   ├── Credits & Attribution.txt
+│   ├── ascii_demo.gif
+│   └── ascii_demo.png
+│   ├── dot_demo.gif
+│   ├── dot_demo.png
+│   └── original.png
 ├── local/
 │   ├── README.md
-│   ├── requirements.txt
-│   └── ascii_dot_art_local.py
-└── assets/                    
+│   ├── ascii_dot_art_local.py
+│   └── requirements.txt
+├── .gitignore           
+├── LICENSE
+└── README.md                    
 ```
 
 ## Tech Stack
