@@ -42,7 +42,7 @@ Available in two versions, so you can run it however you like:
 
 ### Option 1: Google Colab (no setup)
 1. Open a new notebook at [colab.research.google.com](https://colab.research.google.com).
-2. Paste the contents of [`colab/ascii_dot_art_colab.py`](colab/ascii_dot_art_colab.py) into a cell and run it.
+2. Paste the contents of [`Colab/ascii_dot_art_colab.py`](Colab/ascii_dot_art_colab.py) into a cell and run it.
 3. Upload your image, choose a style, download your art.
 
 Full guide: [Colab/README.md](Colab/README.md)
