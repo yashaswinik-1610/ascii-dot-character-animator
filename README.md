@@ -110,12 +110,12 @@ Issues and pull requests are welcome. Ideas: more color presets for the sparkle,
 
 ## Credits & Attribution
 
-* **Sample Artwork:** Official Birthday Illustration (July 20, 2026)
-* **Series:** *Nerd Project* (Korean: *너드 프로젝트*)
-* **Author & Artist:** G Jyeo (그져 / [@g_jyeo](https://x.com))
-* **Publisher:** Polarfox / Arctic Fox Publishing
+**DISCLAIMER** : THE SAMPLE IMAGE USED IN THIS DEMO ABOVE BELONGS TO ITS RESPECTIVE CREATOR AND PUBLISHER. IT IS USED SOLELY FOR NON-COMMERCIAL DEMONSTRATION PURPOSES TO SHOWCASE THE ASCII & DOT-ART CONVERSION OUTPUT OF THIS TOOL.
 
-> **Disclaimer:** The sample image used in the demo above belongs to its respective creator and publisher. It is used solely for non-commercial demonstration purposes to showcase the ASCII and dot-art conversion output of this tool.
+1. **Sample Artwork:** Official Birthday Illustration (July 20, 2026)
+2. **Series:** 'Nerd Project' (Korean: 너드 프로젝트)
+3. **Author & Artist:** G Jyeo (그져 / [@g_jyeo](https://x.com))
+4. **Publisher:** Polarfox / Arctic Fox Publishing
 
 
 If you are the artist or rights holder and would like the image credited differently or removed, please open an issue and it will be taken down promptly.
