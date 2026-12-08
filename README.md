@@ -34,7 +34,7 @@ Available in two versions, so you can run it however you like:
 |:---:|:---:|:---:|
 | <img src="assets/original.png" width="260"> | <img src="assets/ascii_demo.gif" width="260"> | <img src="assets/dot_demo.gif" width="260"> |
 
-*Artwork credit: see [Credits & Attribution](#-credits--attribution) below.*
+*Artwork credit: see [Credits & Attribution](assets/Credits & Attribution.txt) below or from the file.*
 
 ---
 
@@ -110,7 +110,13 @@ Issues and pull requests are welcome. Ideas: more color presets for the sparkle,
 
 ## Credits & Attribution
 
-The sample artwork used in the demo images above was sourced from the Pinterest account [**cheesecherie**](https://in.pinterest.com/cheesecherie/). All rights to the original artwork belong to its respective artist(s). It is shown here only to demonstrate what the tool does, and it is **not** covered by this project's MIT license.
+* **Sample Artwork:** Official Birthday Illustration (July 20, 2026)
+* **Series:** *Nerd Project* (Korean: *너드 프로젝트*)
+* **Author & Artist:** G Jyeo (그져 / [@g_jyeo](https://x.com))
+* **Publisher:** Polarfox / Arctic Fox Publishing
+
+> **Disclaimer:** The sample image used in the demo above belongs to its respective creator and publisher. It is used solely for non-commercial demonstration purposes to showcase the ASCII and dot-art conversion output of this tool.
+
 
 If you are the artist or rights holder and would like the image credited differently or removed, please open an issue and it will be taken down promptly.
 
