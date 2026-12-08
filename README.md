@@ -6,7 +6,7 @@ Available in two versions, so you can run it however you like:
 
 | Version | Best for | Folder |
 |---|---|---|
-| **Google Colab** | No installation, runs in the browser, works on any device | [`colab/`](colab/) |
+| **Google Colab** | No installation, runs in the browser, works on any device | [`Colab/`](Colab/) |
 | **Local (Desktop)** | Offline use, faster, saves straight to your disk | [`local/`](local/) |
 
 ---
@@ -34,7 +34,7 @@ Available in two versions, so you can run it however you like:
 |:---:|:---:|:---:|
 | <img src="assets/original.png" width="260"> | <img src="assets/ascii_demo.gif" width="260"> | <img src="assets/dot_demo.gif" width="260"> |
 
-*Artwork credit: see [Credits](#-credits--attribution) below.*
+*Artwork credit: see [Credits & Attribution](#-credits--attribution) below.*
 
 ---
 
